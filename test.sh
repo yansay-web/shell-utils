@@ -14,5 +14,6 @@ assert_eq() {
 assert_eq "capitalizes a lowercase word" "Hello" "$(capitalize hello)"
 assert_eq "leaves an already-capitalized word unchanged" "World" "$(capitalize World)"
 assert_eq "handles an empty string" "" "$(capitalize "")"
+assert_eq "handles a single-character word" "A" "$(capitalize a)"
 
 echo "All tests passed."
